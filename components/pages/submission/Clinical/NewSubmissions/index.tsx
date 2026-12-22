@@ -165,7 +165,7 @@ const NewSubmissions = (): ReactElement => {
 				<li>
 					Download the{' '}
 					<StyledLink
-						href="https://github.com/virusseq/metadata-schemas/blob/main/virusseq_metadata_template.tsv"
+						href="https://github.com/imicroseq/metadata-schemas/blob/bc0768936cf2b6f21fff52e57ee89a7d07e0a408/consensus_sequence/virusseq_metadata_template.tsv"
 						rel="noopener noreferrer"
 						target="_blank"
 					>
@@ -174,7 +174,7 @@ const NewSubmissions = (): ReactElement => {
 					for the viral sequence metadata and populate it with accepted values for each field. A reference of
 					the accepted values can be found{' '}
 					<StyledLink
-						href="https://github.com/Public-Health-Bioinformatics/DataHarmonizer/blob/master/template/canada_covid19/SOP.pdf"
+						href="https://github.com/cidgoh/pathogen-genomics-package/blob/PGPv5.6.5/templates/canada_covid19/SOP.pdf"
 						rel="noopener noreferrer"
 						target="_blank"
 					>
@@ -193,6 +193,10 @@ const NewSubmissions = (): ReactElement => {
 					is a tool that can be used to help validate the accepted values for each field in your metadata TSV
 					locally before submitting. Download the tool and follow the instructions on the Github repository to
 					pre-validate each field in your metadata before submission.
+				</li>
+				<li>
+					For a host aged 90 or older, enter <span className="code">90+</span>, not the template's "90 - 99"
+					or "100+".
 				</li>
 				<li>If you are using Excel or Google sheets, make sure all characters are UTF-8 encoded.</li>
 			</ol>
