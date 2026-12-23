@@ -39,7 +39,7 @@ const PageLayout = ({ children, subtitle }: { children: ReactNode; subtitle?: st
 				alert={{
 					id: 'virusseq-transition-banner',
 					message:
-						'The VirusSeq Data Portal is expanding into the iMicroSeq Data Portal, which contains additional microbial data. While there were no updates during migration (Feb 5- Mar 12), updates can now proceed. We apologize for any impacts. If you have any problems or feedback, please contact <a href="mailto:info@imicroseq-dataportal.ca" target="_blank">info@imicroseq-dataportal.ca</a>.',
+						'The VirusSeq Data Portal is expanding into the iMicroSeq Data Portal, which contains additional microbial data. If you have any problems or feedback, please contact <a href="mailto:info@imicroseq-dataportal.ca" target="_blank">info@imicroseq-dataportal.ca</a>.',
 				}}
 				key={'virusseq-transition-banner'}
 			/>
