@@ -195,7 +195,14 @@ const Footer = (): ReactElement => {
 						{(NEXT_PUBLIC_ENABLE_LOGIN || NEXT_PUBLIC_ENABLE_REGISTRATION) && !token && (
 							<li>
 								<InternalLink path={INTERNAL_PATHS.LOGIN}>
-									<StyledLink>Submitter Login</StyledLink>
+									<StyledLink
+										css={css`
+											pointer-events: none;
+											color: ${theme.colors.grey_5};
+										`}
+									>
+										Submitter Login
+									</StyledLink>
 								</InternalLink>
 							</li>
 						)}

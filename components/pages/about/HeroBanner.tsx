@@ -24,7 +24,7 @@ import { ReactElement } from 'react';
 
 import { MapleLeaf } from '#components/theme/icons';
 
-import ReleaseData from './ReleaseData';
+// import ReleaseData from './ReleaseData';
 
 /** Layout notes:
   - Article is the full-width background for the hero banner
@@ -115,7 +115,7 @@ const HeroBanner = (): ReactElement => {
 					public health, agriculture, aquaculture, and the environment.
 				</p>
 
-				<ReleaseData />
+				{/* <ReleaseData /> */}
 			</section>
 		</article>
 	);

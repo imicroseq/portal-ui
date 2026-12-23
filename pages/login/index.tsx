@@ -21,7 +21,8 @@
 
 import Router from 'next/router';
 
-import Login from '#components/pages/login';
+// import Login from '#components/pages/login';
+import Error404 from '#components/pages/404';
 import { getConfig } from '#global/config';
 import useAuthContext from '#global/hooks/useAuthContext';
 import { ROOT_PATH } from '#global/utils/constants';
@@ -34,18 +35,19 @@ const LoginPage = createPage({
 	},
 	isPublic: true,
 })(() => {
-	const { NEXT_PUBLIC_ENABLE_LOGIN, NEXT_PUBLIC_ENABLE_REGISTRATION } = getConfig();
-	const { token } = useAuthContext();
+	return <Error404 />;
+	// const { NEXT_PUBLIC_ENABLE_LOGIN, NEXT_PUBLIC_ENABLE_REGISTRATION } = getConfig();
+	// const { token } = useAuthContext();
 
-	return token || // logged in, so it shouldn't give you a login page
-		!(NEXT_PUBLIC_ENABLE_LOGIN || NEXT_PUBLIC_ENABLE_REGISTRATION) ? (
-		(Router.push({
-			pathname: getInternalLink({ path: ROOT_PATH }),
-		}),
-		(<></>)) // shows nothing, while passing TypeScript validations
-	) : (
-		<Login />
-	);
+	// return token || // logged in, so it shouldn't give you a login page
+	// 	!(NEXT_PUBLIC_ENABLE_LOGIN || NEXT_PUBLIC_ENABLE_REGISTRATION) ? (
+	// 	(Router.push({
+	// 		pathname: getInternalLink({ path: ROOT_PATH }),
+	// 	}),
+	// 	(<></>)) // shows nothing, while passing TypeScript validations
+	// ) : (
+	// 	<Login />
+	// );
 });
 
 export default LoginPage;

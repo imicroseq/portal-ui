@@ -19,7 +19,8 @@
  *
  */
 
-import EnvironmentalSubmission from '#components/pages/submission/Environmental';
+// import EnvironmentalSubmission from '#components/pages/submission/Environmental';
+import Error404 from '#components/pages/404';
 import { createPage } from '#global/utils/pages';
 
 const EnvironmentalSubmissionPage = createPage({
@@ -28,7 +29,7 @@ const EnvironmentalSubmissionPage = createPage({
 	},
 	isPublic: false,
 })(() => {
-	return <EnvironmentalSubmission />;
+	return <Error404 />;
 });
 
 export default EnvironmentalSubmissionPage;

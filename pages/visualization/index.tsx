@@ -19,7 +19,8 @@
  *
  */
 
-import Visualization from '#components/pages/visualization';
+// import Visualization from '#components/pages/visualization';
+import Error404 from '#components/pages/404';
 import { createPage } from '#global/utils/pages';
 
 const VisualizationPage = createPage({
@@ -28,7 +29,7 @@ const VisualizationPage = createPage({
 	},
 	isPublic: true,
 })(() => {
-	return <Visualization />;
+	return <Error404 />;
 });
 
 export default VisualizationPage;

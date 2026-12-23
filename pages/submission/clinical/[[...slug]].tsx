@@ -19,7 +19,8 @@
  *
  */
 
-import ClinicalSubmission from '#components/pages/submission/Clinical';
+// import ClinicalSubmission from '#components/pages/submission/Clinical';
+import Error404 from '#components/pages/404';
 import { createPage } from '#global/utils/pages';
 
 const ClinicalSubmissionPage = createPage({
@@ -28,7 +29,7 @@ const ClinicalSubmissionPage = createPage({
 	},
 	isPublic: false,
 })(() => {
-	return <ClinicalSubmission />;
+	return <Error404 />;
 });
 
 export default ClinicalSubmissionPage;

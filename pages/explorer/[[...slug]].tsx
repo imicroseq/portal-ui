@@ -21,7 +21,8 @@
 
 import { useRouter } from 'next/router';
 
-import Explorer from '#components/pages/clinical';
+// import Explorer from '#components/pages/clinical';
+import Error404 from '#components/pages/404';
 import { createPage } from '#global/utils/pages';
 
 const ExplorerPage = createPage({
@@ -34,7 +35,7 @@ const ExplorerPage = createPage({
 		query: { slug = [] },
 	} = useRouter();
 
-	return <Explorer />;
+	return <Error404 />;
 });
 
 export default ExplorerPage;

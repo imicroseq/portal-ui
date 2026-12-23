@@ -19,7 +19,8 @@
  *
  */
 
-import Submission from '#components/pages/submission';
+// import Submission from '#components/pages/submission';
+import Error404 from '#components/pages/404';
 import { createPage } from '#global/utils/pages';
 
 const SubmissionPage = createPage({
@@ -28,7 +29,7 @@ const SubmissionPage = createPage({
 	},
 	isPublic: false,
 })(() => {
-	return <Submission />;
+	return <Error404 />;
 });
 
 export default SubmissionPage;

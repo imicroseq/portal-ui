@@ -72,7 +72,17 @@ const PageContent = (): ReactElement => {
 					`}
 				>
 					A selection of resources are noted below that enable further analyses of the{' '}
-					<InternalLink path={INTERNAL_PATHS.EXPLORER}>iMicroSeq Data</InternalLink>.
+					<InternalLink path={INTERNAL_PATHS.EXPLORER}>
+						<a
+							css={css`
+								pointer-events: none;
+								color: ${theme.colors.grey_5};
+							`}
+						>
+							iMicroSeq Data
+						</a>
+					</InternalLink>
+					.
 					<br />
 					All of these resources are Open Source and freely available. If you have a resource you would like
 					to see listed here, or any feedback, please{' '}

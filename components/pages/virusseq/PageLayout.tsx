@@ -33,8 +33,8 @@ const PageLayout = ({ children, subtitle }: { children: ReactNode; subtitle?: st
 		<>
 			<PageHead subtitle={subtitle} />
 
-			{/* <SystemAlerts /> */}
-			{/* TODO: custom banner for launch. remove me later */}
+			<SystemAlerts setting="NEXT_PUBLIC_VIRUSSEQ_SYSTEM_ALERTS" />
+			{/* The legacy transition banner is fixed, as in production 2.0.0, and always shows below the configured ones */}
 			<SystemAlert
 				alert={{
 					id: 'virusseq-transition-banner',

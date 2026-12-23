@@ -26,7 +26,7 @@ import { InternalLink as Link, StyledLinkAsButton } from '#components/Link';
 import { MapleLeaf } from '#components/theme/icons';
 import { INTERNAL_PATHS } from '#global/utils/constants';
 
-import ReleaseData from './ReleaseData';
+// import ReleaseData from './ReleaseData';
 
 /** Layout notes:
   - Article is the full-width background for the hero banner
@@ -120,7 +120,7 @@ const HeroBanner = (): ReactElement => {
 					from the VirusSeq Data Portal or environmental data associated with the iMicroSeq Data Portal.
 				</p>
 
-				<ReleaseData />
+				{/* <ReleaseData /> */}
 
 				<div
 					css={css`
@@ -131,17 +131,13 @@ const HeroBanner = (): ReactElement => {
 						<StyledLinkAsButton
 							css={css`
 								${theme.typography.button};
-								background-color: ${theme.colors.accent3};
-								border-color: ${theme.colors.accent3};
+								background-color: ${theme.colors.grey_5};
+								border-color: ${theme.colors.grey_5};
 								line-height: 20px;
 								margin-right: 15px;
 								padding: 8px 20px;
 								width: fit-content;
-
-								&:hover {
-									color: ${theme.colors.white};
-									background-color: ${theme.colors.accent3_dark};
-								}
+								pointer-events: none;
 							`}
 						>
 							Explore clinical case data
@@ -152,17 +148,13 @@ const HeroBanner = (): ReactElement => {
 						<StyledLinkAsButton
 							css={css`
 								${theme.typography.button};
-								background-color: ${theme.colors.accent3};
-								border-color: ${theme.colors.accent3};
+								background-color: ${theme.colors.grey_5};
+								border-color: ${theme.colors.grey_5};
 								line-height: 20px;
 								margin-right: 15px;
 								padding: 8px 20px;
 								width: fit-content;
-
-								&:hover {
-									color: ${theme.colors.white};
-									background-color: ${theme.colors.accent3_dark};
-								}
+								pointer-events: none;
 							`}
 						>
 							Explore environmental data
@@ -173,17 +165,13 @@ const HeroBanner = (): ReactElement => {
 						<StyledLinkAsButton
 							css={css`
 								${theme.typography.button};
-								background-color: ${theme.colors.accent3};
-								border-color: ${theme.colors.accent3};
+								background-color: ${theme.colors.grey_5};
+								border-color: ${theme.colors.grey_5};
 								line-height: 20px;
 								margin-right: 15px;
 								padding: 8px 20px;
 								width: fit-content;
-
-								&:hover {
-									color: ${theme.colors.white};
-									background-color: ${theme.colors.accent3_dark};
-								}
+								pointer-events: none;
 							`}
 						>
 							Download the Data

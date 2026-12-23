@@ -123,6 +123,10 @@ const NavBar = (): ReactElement => {
 									className={cx({
 										active: router.asPath.startsWith(INTERNAL_PATHS.CLINICAL_EXPLORATION),
 									})}
+									css={css`
+										pointer-events: none;
+										color: ${theme.colors.grey_5};
+									`}
 								>
 									Clinical-VirusSeq
 								</StyledListLink>
@@ -132,6 +136,10 @@ const NavBar = (): ReactElement => {
 									className={cx({
 										active: router.asPath.startsWith(INTERNAL_PATHS.ENVIRONMENTAL_EXPLORATION),
 									})}
+									css={css`
+										pointer-events: none;
+										color: ${theme.colors.grey_5};
+									`}
 								>
 									Environmental-Wastewater
 								</StyledListLink>
@@ -218,7 +226,13 @@ const NavBar = (): ReactElement => {
 					/>
 
 					<InternalLink path={INTERNAL_PATHS.RELEASES}>
-						<StyledNavBarLink className={cx({ active: router.asPath.startsWith(INTERNAL_PATHS.RELEASES) })}>
+						<StyledNavBarLink
+							className={cx({ active: router.asPath.startsWith(INTERNAL_PATHS.RELEASES) })}
+							css={css`
+								pointer-events: none;
+								color: ${theme.colors.grey_5};
+							`}
+						>
 							Data Releases
 						</StyledNavBarLink>
 					</InternalLink>

@@ -27,11 +27,21 @@ import { AlertDef, isAlertDefs, SystemAlert } from './helper';
 
 const SYSTEM_ALERTS_LOCAL_STORAGE_KEY = 'SYSTEM_ALERTS_DISMISSED_IDS';
 
-const SystemAlerts = () => {
+type AlertsSetting = 'NEXT_PUBLIC_SYSTEM_ALERTS' | 'NEXT_PUBLIC_VIRUSSEQ_SYSTEM_ALERTS';
+
+/**
+ * Renders the alerts defined as JSON in a public setting, NEXT_PUBLIC_SYSTEM_ALERTS by default.
+ * Each setting keeps its own list of dismissed alert IDs, so pages showing different lists don't clear each other's.
+ */
+const SystemAlerts = ({ setting = 'NEXT_PUBLIC_SYSTEM_ALERTS' }: { setting?: AlertsSetting }) => {
+	const storageKey =
+		setting === 'NEXT_PUBLIC_SYSTEM_ALERTS'
+			? SYSTEM_ALERTS_LOCAL_STORAGE_KEY
+			: `${SYSTEM_ALERTS_LOCAL_STORAGE_KEY}_${setting}`;
+
 	const getParsedSystemAlerts = () => {
 		try {
-			const { NEXT_PUBLIC_SYSTEM_ALERTS } = getConfig();
-			const systemAlerts = JSON.parse(NEXT_PUBLIC_SYSTEM_ALERTS);
+			const systemAlerts = JSON.parse(getConfig()[setting]);
 			if (!isAlertDefs(systemAlerts)) {
 				throw new Error('System Alert types are invalid!');
 			}
@@ -48,10 +58,10 @@ const SystemAlerts = () => {
 	const [dismissedAlertIds, setDismissedAlertIds] = useState<Array<string>>([]);
 
 	const getLocalStorage = () => {
-		return JSON.parse(localStorage.getItem(SYSTEM_ALERTS_LOCAL_STORAGE_KEY) || '[]');
+		return JSON.parse(localStorage.getItem(storageKey) || '[]');
 	};
 	const setLocalStorage = (ids: string[]) => {
-		localStorage.setItem(SYSTEM_ALERTS_LOCAL_STORAGE_KEY, JSON.stringify(ids));
+		localStorage.setItem(storageKey, JSON.stringify(ids));
 	};
 
 	useEffect(() => {

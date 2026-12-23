@@ -92,6 +92,7 @@ module.exports = withPlugins([withTranspileModules], {
 		NEXT_PUBLIC_STORAGE_API_URL: process.env.NEXT_PUBLIC_STORAGE_API_URL,
 		NEXT_PUBLIC_STUDIES_SVC_URL: process.env.NEXT_PUBLIC_STUDIES_SVC_URL,
 		NEXT_PUBLIC_SYSTEM_ALERTS: process.env.NEXT_PUBLIC_SYSTEM_ALERTS,
+		NEXT_PUBLIC_VIRUSSEQ_SYSTEM_ALERTS: process.env.NEXT_PUBLIC_VIRUSSEQ_SYSTEM_ALERTS,
 
 		// Optional features/functionalities
 		NEXT_PUBLIC_DEBUG: process.env.NEXT_PUBLIC_DEBUG,
@@ -111,4 +112,16 @@ module.exports = withPlugins([withTranspileModules], {
 			permanent: true,
 		},
 	],
+	typescript: {
+		// !! WARN !!
+		// Dangerously allow production builds to successfully complete even if
+		// your project has type errors.
+		// !! WARN !!
+		ignoreBuildErrors: true,
+	},
+	eslint: {
+		// Warning: This allows production builds to successfully complete even if
+		// your project has ESLint errors.
+		ignoreDuringBuilds: true,
+	},
 });

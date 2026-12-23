@@ -70,6 +70,7 @@ type Config = {
 	NEXT_PUBLIC_STORAGE_API_URL: string;
 	NEXT_PUBLIC_STUDIES_SVC_URL: string;
 	NEXT_PUBLIC_SYSTEM_ALERTS: string;
+	NEXT_PUBLIC_VIRUSSEQ_SYSTEM_ALERTS: string;
 	// Optional features/functionalities
 	NEXT_PUBLIC_DEBUG: boolean;
 	NEXT_PUBLIC_ENABLE_CLINICAL_QUICKSEARCH: boolean;
@@ -147,6 +148,7 @@ export const getConfig = (): Config => {
 		NEXT_PUBLIC_STORAGE_API_URL: publicConfig.NEXT_PUBLIC_STORAGE_API_URL || '',
 		NEXT_PUBLIC_STUDIES_SVC_URL: publicConfig.NEXT_PUBLIC_STUDIES_SVC_URL || '',
 		NEXT_PUBLIC_SYSTEM_ALERTS: publicConfig.NEXT_PUBLIC_SYSTEM_ALERTS || '[]',
+		NEXT_PUBLIC_VIRUSSEQ_SYSTEM_ALERTS: publicConfig.NEXT_PUBLIC_VIRUSSEQ_SYSTEM_ALERTS || '[]',
 
 		// Optional features/functionalities
 		NEXT_PUBLIC_DEBUG: isBoolean(publicConfig.NEXT_PUBLIC_DEBUG),

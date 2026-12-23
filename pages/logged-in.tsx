@@ -24,6 +24,7 @@ import Router from 'next/router';
 import { useEffect } from 'react';
 import urlJoin from 'url-join';
 
+import Error404 from '#components/pages/404';
 import Loader from '#components/Loader';
 import PageLayout from '#components/PageLayout';
 import { getConfig } from '#global/config';
@@ -77,46 +78,47 @@ const LoginLoaderPage = createPage({
 	},
 	isPublic: true,
 })(() => {
-	const { logEvent } = useTrackingContext();
+	return <Error404 />;
+	// const { logEvent } = useTrackingContext();
 
-	useEffect(() => {
-		fetchEgoToken((action) => {
-			logEvent({
-				category: 'User',
-				action,
-			});
-		});
-	}, [logEvent]);
+	// useEffect(() => {
+	// 	fetchEgoToken((action) => {
+	// 		logEvent({
+	// 			category: 'User',
+	// 			action,
+	// 		});
+	// 	});
+	// }, [logEvent]);
 
-	return (
-		<PageLayout>
-			<div
-				css={(theme) =>
-					css`
-						display: flex;
-						flex-direction: column;
-						justify-content: center;
-						align-items: center;
-						background-color: ${theme.colors.grey_2};
-					`
-				}
-			>
-				<Loader margin="0 auto" />
+	// return (
+	// 	<PageLayout>
+	// 		<div
+	// 			css={(theme) =>
+	// 				css`
+	// 					display: flex;
+	// 					flex-direction: column;
+	// 					justify-content: center;
+	// 					align-items: center;
+	// 					background-color: ${theme.colors.grey_2};
+	// 				`
+	// 			}
+	// 		>
+	// 			<Loader margin="0 auto" />
 
-				<div
-					css={(theme) =>
-						css`
-							margin-top: 2rem;
-							color: ${theme.colors.accent};
-							${theme.typography.heading}
-						`
-					}
-				>
-					Logging in...
-				</div>
-			</div>
-		</PageLayout>
-	);
+	// 			<div
+	// 				css={(theme) =>
+	// 					css`
+	// 						margin-top: 2rem;
+	// 						color: ${theme.colors.accent};
+	// 						${theme.typography.heading}
+	// 					`
+	// 				}
+	// 			>
+	// 				Logging in...
+	// 			</div>
+	// 		</div>
+	// 	</PageLayout>
+	// );
 });
 
 export default LoginLoaderPage;

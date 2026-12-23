@@ -19,7 +19,8 @@
  *
  */
 
-import EnvironmentalData from '#components/pages/environmental';
+// import EnvironmentalData from '#components/pages/environmental';
+import Error404 from '#components/pages/404';
 import { createPage } from '#global/utils/pages';
 
 const EnvironmentalDataPage = createPage({
@@ -28,7 +29,7 @@ const EnvironmentalDataPage = createPage({
 	},
 	isPublic: true,
 })(() => {
-	return <EnvironmentalData />;
+	return <Error404 />;
 });
 
 export default EnvironmentalDataPage;

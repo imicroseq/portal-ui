@@ -19,7 +19,8 @@
  *
  */
 
-import User from '#components/pages/user';
+// import User from '#components/pages/user';
+import Error404 from '#components/pages/404';
 import { createPage } from '#global/utils/pages';
 
 const UserPage = createPage({
@@ -27,7 +28,7 @@ const UserPage = createPage({
 		return { egoJwt };
 	},
 })(() => {
-	return <User />;
+	return <Error404 />;
 });
 
 export default UserPage;

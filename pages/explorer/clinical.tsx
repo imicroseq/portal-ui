@@ -19,7 +19,8 @@
  *
  */
 
-import ClinicalCasesData from '#components/pages/clinical';
+// import ClinicalCasesData from '#components/pages/clinical';
+import Error404 from '#components/pages/404';
 import { createPage } from '#global/utils/pages';
 
 const ClinicalCasesDataPage = createPage({
@@ -28,7 +29,7 @@ const ClinicalCasesDataPage = createPage({
 	},
 	isPublic: true,
 })(() => {
-	return <ClinicalCasesData />;
+	return <Error404 />;
 });
 
 export default ClinicalCasesDataPage;

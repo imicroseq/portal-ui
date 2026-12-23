@@ -20,8 +20,9 @@
  */
 
 import Error401 from '#components/pages/401';
-import ManageStudies from '#components/pages/studies';
-import useAuthContext from '#global/hooks/useAuthContext';
+// import ManageStudies from '#components/pages/studies';
+import Error404 from '#components/pages/404';
+// import useAuthContext from '#global/hooks/useAuthContext';
 import { createPage } from '#global/utils/pages';
 
 const StudiesPage = createPage({
@@ -30,8 +31,9 @@ const StudiesPage = createPage({
 	},
 	isPublic: false,
 })(() => {
-	const { userHasAccessToStudySvc } = useAuthContext();
-	return userHasAccessToStudySvc ? <ManageStudies /> : <Error401 />;
+	return <Error404 />;
+	// const { userHasAccessToStudySvc } = useAuthContext();
+	// return userHasAccessToStudySvc ? <ManageStudies /> : <Error401 />;
 });
 
 export default StudiesPage;
